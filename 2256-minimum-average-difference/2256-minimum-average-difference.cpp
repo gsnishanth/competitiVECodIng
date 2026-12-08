@@ -4,7 +4,7 @@ public:
         int n=nums.size();
         long long avgMini=INT_MAX;
         long long sum=0;
-        int ans=0;
+        long long ans=0;
         long long rem=0;
         for(auto num:nums)
         {
