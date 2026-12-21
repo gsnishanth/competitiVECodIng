@@ -13,7 +13,6 @@ public:
     bool isPalindrome(ListNode* head) {
        stack<int>st;
        ListNode* temp=head;
-       ListNode* temp1=temp;
        while(temp)
        {
             st.push(temp->val);
@@ -21,12 +20,12 @@ public:
        }
        while(!st.empty())
        {
-          if(temp1->val!=st.top())
+          if(head->val!=st.top())
           {
             return false;
           }
           st.pop();
-          temp1=temp1->next;
+          head=head->next;
        }
        return true;
     }
